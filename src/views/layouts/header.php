@@ -67,7 +67,7 @@
             <form class="search-bar">
               <i class="bi bi-search search-icon"></i>
               <input type="text" class="search-field" placeholder="Search for products, brands, and more...">
-              <button class="search-submit" type="submit">Search</button>
+              <button class="search-submit" type="submit">Buscar</button>
             </form>
           </div>
 
@@ -84,8 +84,8 @@
                 </button>
                 <div class="dropdown-menu account-flyout">
                   <div class="flyout-header">
-                    <h6>Welcome Back</h6>
-                    <p>Log in for a personalized experience</p>
+                    <h6>Bienvenidos</h6>
+                    <p>A una nueva experiencia en Drapps</p>
                   </div>
                   <div class="flyout-actions">
                     <a href="login.html" class="btn btn-primary-action">Log In</a>
